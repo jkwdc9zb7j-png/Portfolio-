@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Okikiola Matti | 3D Slicer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    max-width:800px;
+    margin:auto;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#e2e8f0;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.project{
+    margin-bottom:20px;
+}
+
+.project h3{
+    color:#1e293b;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Okikiola Matti</h1>
+    <p>
+        Healthcare professional with a background in Medical Laboratory Science
+        and an interest in medical imaging, visualization, and 3D reconstruction
+        using 3D Slicer.
+    </p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a Medical Laboratory Science graduate with clinical exposure
+                and experience working with healthcare data. My interest in
+                medical imaging has led me to explore 3D Slicer for image
+                visualization, segmentation, and 3D model generation from
+                DICOM-based imaging datasets.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Featured Project</h2>
+
+        <div class="card project">
+            <h3>Brain MRI Segmentation and 3D Reconstruction</h3>
+
+            <p>
+                Performed image segmentation and 3D visualization of brain MRI
+                datasets using 3D Slicer to generate anatomical models for
+                educational and research purposes.
+            </p>
+
+            <br>
+
+            <strong>Objectives</strong>
+            <ul>
+                <li>Import and manage DICOM datasets.</li>
+                <li>Segment anatomical structures using Segment Editor.</li>
+                <li>Create 3D renderings for visualization.</li>
+                <li>Export models in STL format.</li>
+            </ul>
+
+            <br>
+
+            <strong>Tools Used</strong>
+            <ul>
+                <li>3D Slicer</li>
+                <li>DICOM Module</li>
+                <li>Segment Editor</li>
+                <li>Volume Rendering</li>
+                <li>Model Export</li>
+            </ul>
+
+            <br>
+
+            <strong>Outcome</strong>
+            <p>
+                Generated interactive 3D visualizations of brain structures and
+                produced models suitable for educational demonstrations and
+                anatomical review.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="card">
+            <div class="skills">
+                <span class="skill">3D Slicer</span>
+                <span class="skill">DICOM Handling</span>
+                <span class="skill">Medical Imaging</span>
+                <span class="skill">Segmentation</span>
+                <span class="skill">Volume Rendering</span>
+                <span class="skill">3D Reconstruction</span>
+                <span class="skill">STL Export</span>
+                <span class="skill">Healthcare Data Analysis</span>
+                <span class="skill">Clinical Laboratory Science</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+            <h3>Bachelor of Medical Laboratory Science (B.MLS)</h3>
+            <p>Fountain University, Osogbo</p>
+            <p>Specialization: Chemical Pathology</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Okikiola Matti | Medical Imaging & Healthcare Portfolio</p>
+</footer>
+
+</body>
+</ht
